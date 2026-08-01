@@ -1,0 +1,46 @@
+{
+  "name": "mini-hut",
+  "palette": {
+    "C": "cobblestone",
+    "O": "oak_planks",
+    "G": "glass",
+    "T": "torch"
+  },
+  "layers": [
+    [
+      "CCCCC",
+      "CCCCC",
+      "CCCCC",
+      "CCCCC",
+      "CCCCC"
+    ],
+    [
+      "COOOO",
+      "O...O",
+      "O...O",
+      "O...O",
+      "OOOOO"
+    ],
+    [
+      "COGOO",
+      "O...O",
+      "G...G",
+      "O...O",
+      "OOOOO"
+    ],
+    [
+      "COOOO",
+      "O...O",
+      "O...O",
+      "O...O",
+      "OOOOO"
+    ],
+    [
+      "OOOOO",
+      "OOOOO",
+      "OOOOO",
+      "OOOOO",
+      "OOOOO"
+    ]
+  ]
+}
