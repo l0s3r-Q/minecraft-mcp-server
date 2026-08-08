@@ -38,7 +38,7 @@ async function main() {
   const port = Number(arg('port', '25565'));
   const username = arg('username', 'TraeBot');
   const version = arg('version', '1.20.1');
-  const batchRoot = arg('batch-root', path.resolve('D:/Administrator/桌面/AI工作区'));
+  const batchRoot = arg('batch-root', path.resolve(process.env.HOME || process.env.USERPROFILE || '.'));
 
   console.log('=== Live agent verify 3.4 ===');
   console.log(`connect ${username} → ${host}:${port} v=${version}`);
